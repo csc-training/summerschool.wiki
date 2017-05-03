@@ -9,7 +9,7 @@ CSC Summer School brings together undergraduate and graduate students and postdo
 
 ## Social
 
-* ​A Facebook group for the participants. 
+* ​A private [[Facebook group|https://www.facebook.com/groups/184021575452820/]] for the participants. 
 * Use the hashtag #CSCSummerSchool when tweeting about the school.
 * Helsinki guide - Things to see & do in Helsinki. 
 
