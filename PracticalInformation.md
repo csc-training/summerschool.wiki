@@ -34,6 +34,8 @@
 
  * The venue is by a lake, remember a swimming suit. 
 
+ * Shampoo & shower gel, it won't be a hotel room.
+
  * Check at http://www.worldstandards.eu/electricity/plug-voltage-by-country/ whether the Finnish electricity plug is similar to yours, and bring a converter if needed. 
 
  * There may be some mosquitoes around (not dangerous in any manner, only annoying). Taking some antihistamine daily will help in reducing the itching of the bites. Consider bringing some repellent if you are really annoyed by those buggers. 
