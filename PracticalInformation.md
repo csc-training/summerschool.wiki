@@ -45,7 +45,7 @@
  * Food/drinks: there will be plenty of food served throughout the summer school. Note that there are only limited opportunities to purchase extra drinks etc. (e.g. for sport or evening activities), so if you think you need any extra supplies, consider bringing them with you. We will have a lounge with a small kitchen in our dedicated use. The kitchen features a fridge, water boiler and a coffee maker. 
   - Announced special diets have been communicated to the venue, but if you are unsure with anything, just contact us.
 
-## Lightiing talks
+## Lightning talks
 
 On the fifth day of the school the floor will be yours to present your research interests for other attendees. So take your latest conference or seminar talk, squeeze it in a 5 minute lightning talk (minding the very much varying background of the attendees, having HPC as the only common denominator); we will be listening to these on Saturday evening.
 
