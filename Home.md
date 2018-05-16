@@ -1,4 +1,4 @@
-# CSC Summer School in High Performance Computing 2017
+# CSC Summer School in High Performance Computing 2018
 
 CSC Summer School brings together undergraduate and graduate students and postdoctoral researchers in different disciplines of scientific computing. The contents consist of lectures and hands-on training on parallel programming, code optimization and other necessary skills in high-performance computing. 
 
@@ -14,7 +14,6 @@ CSC Summer School brings together undergraduate and graduate students and postdo
 
 ## Social
 
-* ​A private [[Facebook group|https://www.facebook.com/groups/184021575452820/]] for the present participants.
 * A [[LinkedIn group|https://www.linkedin.com/groups/12051233]] for present participants and alumni.
 * Use the hashtag #CSCSummerSchool when tweeting about the school.
 * [[Helsinki guide|HelsinkiGuide]] - Things to see & do in Helsinki. 
