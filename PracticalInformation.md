@@ -6,9 +6,9 @@
 
  * The airport to fly in is the Helsinki International (HEL). From there you can take the airport train (38 min) or the Finnair bus (35 min) to the Helsinki city center. 
 
- * On Tuesday, June 27, there will be a charter bus to the venue that leaves from a bus stop just outside the Modern Art Museum Kiasma, near the Helsinki central railway station, at 9:00. The bus should have a "CSC summer school" sign visible somewhere.
+ * On Tuesday, June 26, there will be a charter bus to the venue that leaves from a bus stop just outside the Modern Art Museum Kiasma, near the Helsinki central railway station, at 9:00. The bus should have a "CSC summer school" sign visible somewhere.
 
- * A bus back to Helsinki city on the last day (July 5) leaves from Solvalla at 13:00 and it takes an hour at the most for it to reach Helsinki city. Plan your travel accordingly. 
+ * A bus back to Helsinki city on the last day (July 4) leaves from Solvalla at 16:00 and it takes an hour at the most for it to reach Helsinki city. Plan your travel accordingly. 
 
  * It is also possible to get to the venue on your own; public transportation works quite well. Plan your travel at http://reittiopas.fi.
 
@@ -45,9 +45,9 @@
  * Food/drinks: there will be plenty of food served throughout the summer school. Note that there are only limited opportunities to purchase extra drinks etc. (e.g. for sport or evening activities), so if you think you need any extra supplies, consider bringing them with you. We will have a lounge with a small kitchen in our dedicated use. The kitchen features a fridge, water boiler and a coffee maker. 
   - Announced special diets have been communicated to the venue, but if you are unsure with anything, just contact us.
 
-## Posters & presentation karaoke
+## Lightiing talks
 
-On the third day of the school the floor will be yours to present your research interests for other attendees. So take your latest conference or seminar talk, squeeze it in a 5-10 minute lightning talk (minding the very much varying background of the attendees, having HPC as the only common denominator); we will be listening to these on Thursday evening. An alternative is to bring a recent poster with you (just take an old one, no need to prepare a new for the school).
+On the fifth day of the school the floor will be yours to present your research interests for other attendees. So take your latest conference or seminar talk, squeeze it in a 5 minute lightning talk (minding the very much varying background of the attendees, having HPC as the only common denominator); we will be listening to these on Saturday evening.
 
 ## Bring entertainment for the spare time
 
