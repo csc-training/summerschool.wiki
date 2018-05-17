@@ -47,23 +47,22 @@
 
 ## Lightning talks
 
-On the fifth day of the school the floor will be yours to present your research interests for other attendees. So take your latest conference or seminar talk, squeeze it in a 5 minute lightning talk (minding the very much varying background of the attendees, having HPC as the only common denominator); we will be listening to these on Saturday evening.
+On the fifth day of the school the floor will be yours to present your research interests for other attendees. Prepare a lightning talk, 5 minutes sharp, about what are you working on. Please mind the very much varied background of the attendees, having HPC as the only common denominator. we will be listening to these on Saturday evening.
 
 ## Bring entertainment for the spare time
 
  * DVD's/Blu-rays of good series and movies.
  * Board, card, role-playing etc games - there will be a lot of good company around for playing them.
- * It would be very cool to have one or two acoustic guitars around!
- * We can also arrange a PS4 or alike on site, upon request. 
+ * We can also arrange a PS4 or alike on site, upon request. Just let us know if you want to have one around.
    
 ## Sports
 
 Doing sports is an important theme of the school. Please participate actively in the sports sessions in the agenda and try out sport activities you are not familiar with yet! 
 
 In addition to the instructed sports sessions in the agenda, you have plenty of other possibilities.
- * You will have a free access every day to a pretty decent gym (during the opening hours of Solvalla Arena, 08-21), featuring a good selection of free weights, most typical machines, and some cardio equipment.
+ * You will have a free access every day to a pretty decent gym (during the opening hours of Solvalla Arena, about 08-21), featuring a good selection of free weights, most typical machines, and some cardio equipment.
  * There are very nice jogging and mountain biking routes starting from the front door of our Rinne building. Hilly and thus quite demanding, but nice. (Mountain bikes not provided; just if you happen to own one and you live in the Helsinki region you may want to consider bringing it with you.)
- * Also football fields and a running track in our use outside the times they are reserved for sports teams. 
+ * Also football fields and a running track can be used outside the times they are reserved for sports teams. 
 
 ## Miscellaneous
 
