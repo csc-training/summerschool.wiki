@@ -45,33 +45,13 @@ Have some "pussikalja" (=buy a bagful of beer from a grocery store and drink the
 
 Best way to find restaurants in Helsinki: ​http://eat.fi/en/helsinki
 
-### Finnish
-
-* Kosmos (Kalevankatu 3) serves 20’s and 30’s style "international Finnish" cuisine.
-* Sea Horse (Kapteeninkatu 11) and Salve (Hietalahdenranta 11) are old and traditional Finnish restaurants with emphasis on sea food.
-* Juuri (Korkeavuorenkatu 27) has Finnish tapas ("sapas"). Reservations highly recommended.
-* [Tram or Metro] Ravintola Cella (Fleminginkatu 15), authentic finnish food since 1969.
-* Possibly the best place for coffee and a cinnamon roll is Cafe Regatta (Merikannontie 10). Cash only. 
-
-### International
-
-* Kabuki (Lapinlahdenkatu 12), Tokio 55 (Runeberginkatu 55) and Ichiban Sushi (Mikonkatu 8) are Japanese restaurants popular among the locals.
-* Pizzerias are everywhere, popular Mamma Rosa (Runeberginkatu 55) and tiny Pompei (Snellmaninkatu 16) are picked up here.
-* Bamboo Center (Annankatu 29) is a Malaysian restaurant famous for its tofu dishes. 
-
-### Vegetarian
-
-* Vegemesta (Pieni Roobertinkatu 2-4) Mainly burgers
-* [Tram or Metro] Soi Soi (Vaasankatu 9)
-* [Tram or Metro] Silvoplee (Toinen linja 3). Buffet table, pay by weight. 
-
 ## Places to drink
 
 ### Pubs
 
- * [Tram or Metro] Try pub hopping in the numerous, romantically rundown pubs of Vaasankatu in Kallio. Cheap beer. If you like spice try the "Molotow Cocktail" in Bar Molotow (Vaasankatu 29).
+ * [Tram or Metro] Try pub hopping in the numerous, shabby pubs of Vaasankatu in Kallio. Cheap beer. 
  * [Tram or Metro] Siltanen (Hämeentie 13 B) A true living room of Kallio with fresh and eclectic DJs and a nice selection of food. ​http://www.siltanen.org/
-* Around Iso Roobertinkatu you’ll find a lot of bars and clubs, which are considered trendy. Be sure to check out Bar Llamas (Iso Roobertinkatu 14).
+* Around Iso Roobertinkatu you'll find a lot of bars and clubs, which are considered trendy. Be sure to check out Bar Llamas (Iso Roobertinkatu 14).
 * Kaisla (Vilhonkatu 4) and Vltava (Elielinaukio) feature the best beer selections.
 * Some brewery pubs in Helsinki: Teerenpeli (Olavinkatu 2) and Bruuveri (Fredrikinkatu 63, Kamppi shopping centre) 
 
@@ -79,7 +59,6 @@ Best way to find restaurants in Helsinki: ​http://eat.fi/en/helsinki
 
 * Steam Hellsinki (Olavinkatu 1): A steampunk (Victorian scifi) bar ​https://www.facebook.com/SteamHellsinki
 * Cafe Moskva (Eerikinkatu 11): if you have seen a film by either of Kaurismäki brothers, you know what to expect.
-* Zetor (Mannerheimintie 3): it either makes fun of or glamours Finnish agricultural areas and rural way of life. Kitchen is open until 3 am.
 * Bar Bhangra (Runeberginkatu 28) is a fun and eclectic Bollywood-styled bar. 
 
 ### For those who dress in black or otherwise like more rock bars
