@@ -10,7 +10,6 @@ CSC Summer School brings together undergraduate and graduate students and postdo
 
 * [[Practical information|PracticalInformation]] 
 * [[Prerequisite information|Prerequisities]]
-* [[Briefing session|https://www.csc.fi/documents/200270/272443/Briefing-slides/b029f625-1448-404d-8148-2df58ca7ef4d]]
 
 ## Social
 
