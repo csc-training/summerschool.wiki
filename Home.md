@@ -3,8 +3,8 @@
 CSC Summer School brings together undergraduate and graduate students and postdoctoral researchers in different disciplines of scientific computing. The contents consist of lectures and hands-on training on parallel programming, code optimization and other necessary skills in high-performance computing. 
 
 ## Materials
-* [[Lecture slides|https://www.csc.fi/documents/200270/272443/CSCSummerSchool2017-lectures/8c301e6f-a74c-429a-b911-058d3df56071]] (2017 edition, 19 MB pdf file)
-* [[Exercise assignments|https://www.csc.fi/documents/200270/272443/CSCSummerSchool2017-exercises/ddedb3e3-e4e9-4da4-b9e4-a2fc100f2ad5]] (2017 edition, 5 MB pdf file)
+* [[Lecture slides|https://www.csc.fi/documents/200270/272443/CSCSummerSchool2017-lectures/8c301e6f-a74c-429a-b911-058d3df56071]] (2017 edition, 19 MB pdf file - will be replaced shortly with this year's lectures)
+* [[Exercise assignments|https://www.csc.fi/documents/200270/272443/CSCSummerSchool2017-exercises/ddedb3e3-e4e9-4da4-b9e4-a2fc100f2ad5]] (2017 edition, 5 MB pdf file - will be replaced shortly with this year's lectures)
 
 ## Advance information
 
