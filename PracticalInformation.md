@@ -8,7 +8,7 @@
 
  * On Tuesday, June 26, there will be a charter bus to the venue that leaves from a bus stop just outside the Modern Art Museum Kiasma, near the Helsinki central railway station, at 9:00. The bus should have a "CSC summer school" sign visible somewhere.
 
- * A bus back to Helsinki city on the last day (July 4) leaves from Solvalla at 16:00 and it takes an hour at the most for it to reach Helsinki city. Plan your travel accordingly. 
+ * A bus back to Helsinki city on the last day (July 4) leaves from Solvalla at 16:15 and it takes an hour at the most for it to reach Helsinki city. Plan your travel accordingly. 
 
  * It is also possible to get to the venue on your own; public transportation works quite well. Plan your travel at http://reittiopas.fi.
 
