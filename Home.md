@@ -4,7 +4,7 @@ CSC Summer School brings together undergraduate and graduate students and postdo
 
 ## Materials
 * [[Lecture slides|https://drive.google.com/open?id=1H96XiSiXABA2g_TVFluLILTCDXQD80B2]] (22 MB pdf file)
-* [[Exercise assignments|https://drive.google.com/open?id=1H96XiSiXABA2g_TVFluLILTCDXQD80B2]] (5 MB pdf file)
+* [[Exercise assignments|https://drive.google.com/open?id=1912gZ0QH8BQJpDgVxlruvqW52vX2rGF7]] (5 MB pdf file)
 
 ## Advance information
 
