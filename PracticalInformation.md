@@ -28,7 +28,7 @@
 
  * We have had an access to a washing machine during some of the previous schools. However, the venue's washing machines are not really meant for guests and therefore this cannot be 100% guaranteed. It might be better to drag enough clothes with you just in case. 
 
- * See the agenda (and the notes about sports below) for the nature of the instructed sports sessions and bring suitable outfit, i.e. both outdoor and indoor sport shoes and clothing will be needed. 
+ * See the agenda (and the notes about sports below) for the nature of the instructed sports sessions and bring suitable outfit, i.e. both outdoor and indoor sport shoes and clothing will be needed. Bring some sort of water bottle with you too.
 
  * Towels and linen will be provided by the venue. However, according to previous years' experience, an additional towel may come handy (just one won't get dry between the afternoon sports and evening saunas, for instance). 
 
