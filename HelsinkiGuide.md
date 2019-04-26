@@ -4,7 +4,7 @@
 
 In the daytime the combination of the bus 245 to "Espoon keskus" and a regional train from there (and the reverse) works quite ok. However, you should bear in mind that the 245 connection disappears early: the last one leaves such that you can make it with the U-train leaving at 20:37 from the Helsinki central railway station. 
 
-The only reasonable option later than that is to take a local train to Leppävaara or to Espoon keskus and a taxi to Solvalla from there. Sharing it e.g. with three other people will make the price reasonable (the full price is around 30-40 euros depending on whether you take it from Leppävaara or Espoon keskus; it will be around 70-80 euros from Helsinki city centre). Remember to catch the last regional train (L) to Espoon keskus at 03:47 (only on Sat and Sun mornings). Next one is at 5:59 so don't panic in case you don't make it. There are later some bus connections, check the ​Reittiopas noting whereabouts they will leave. 
+The only reasonable option later than that is to take a local train to Leppävaara or to Espoon keskus and a taxi to Solvalla from there. Sharing it e.g. with three other people will make the price reasonable (the full price is around 30-40 euros depending on whether you take it from Leppävaara or Espoon keskus; it will be around 70-80 euros from Helsinki city centre). Remember to catch the last regional train (L) to Espoon keskus at 03:47 (only on Sat and Sun mornings). Next one is at 5:59 so don't panic in case you don't make it. There are later some bus connections, check the ​[Reittiopas](https://reittiopas.hsl.fi/) noting whereabouts they will leave. 
 
 ## Places to see
 
