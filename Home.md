@@ -19,11 +19,13 @@ CSC Summer School brings together undergraduate and graduate students and postdo
 * Use the hashtag #CSCSummerSchool when tweeting about the school.
 * [[Helsinki guide|HelsinkiGuide]] - Things to see & do in Helsinki. 
 
+<!---
 ## Running parallel jobs on Sisu 
 
 * Example job scripts for MPI job and hybrid OpenMP MPI job
 * Sisu user's guide: ​https://research.csc.fi/sisu-user-guide
 * [[SLURM ​homepage|https://computing.llnl.gov/linux/slurm/]]
+-->
 
 ## External resources 
 
