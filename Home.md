@@ -3,6 +3,7 @@
 CSC Summer School brings together undergraduate and graduate students and postdoctoral researchers in different disciplines of scientific computing. The contents consist of lectures and hands-on training on parallel programming, code optimization and other necessary skills in high-performance computing. 
 
 ## Materials
+* [[Agenda|https://docs.google.com/spreadsheets/d/1TufhJbOldWKm4r-8GGO1MiF4qTWAi14A6fQBhn2RXbA/edit#gid=841525823]]
 * [[Lecture slides (2018 edition)|https://drive.google.com/open?id=1H96XiSiXABA2g_TVFluLILTCDXQD80B2]] (22 MB pdf file)
 * [[Exercise assignments (2018 edition) |https://drive.google.com/open?id=1912gZ0QH8BQJpDgVxlruvqW52vX2rGF7]] (5 MB pdf file)
 
