@@ -12,6 +12,9 @@
    - Some image viewer
    - Pdf reader 
 
+ * We suggest also that you install [VirtualBox](https://www.virtualbox.org/) and download the provided [virtual machine image](https://kannu.csc.fi/s/kQwfHTq2MA2J9MB). This allows you to work locally if CSC supercomputers become unavailable. VirtualBox works on Windows, Mac and Linux.
+   - Once you have installed VirtualBox and downloaded the `CSCSummerSchool19.ova` image you can import the image via `File` -> `Import Appliance...`
+
 ### Required for working locally 
 
 If you prefer coding on your laptop rather than on a supercomputer platform, ensure you have the following installed:
@@ -20,6 +23,8 @@ If you prefer coding on your laptop rather than on a supercomputer platform, ens
    - git
    - Text editor (emacs, vim, gedit)
    - libpng 
+
+You can naturaly work locally also with above Virtual machine image.
 
 ### Convenient to have 
 
