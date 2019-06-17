@@ -36,3 +36,4 @@ CSC Summer School brings together undergraduate and graduate students and postdo
 * ​[[Introduction to OpenMP|https://computing.llnl.gov/tutorials/openMP/]]
 * ​[[MPI tutorial|https://computing.llnl.gov/tutorials/mpi/]]
 * A gentle introduction to parallel programming with MPI [[​Part 1|http://bit.ly/r7BTwP]], [[​Part 2|http://bit.ly/oDcDMg]], [[​Part 3|http://bit.ly/p560It]] (each link leads to a few-minute video clip)  
+* [MPI Forum](https://www.mpi-forum.org/): official reference documentation etc.
