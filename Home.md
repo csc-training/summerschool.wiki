@@ -4,6 +4,7 @@ CSC Summer School brings together undergraduate and graduate students and postdo
 
 ## Materials
 * [[Agenda|https://docs.google.com/spreadsheets/d/1TufhJbOldWKm4r-8GGO1MiF4qTWAi14A6fQBhn2RXbA/edit#gid=841525823]]
+* [[Slides from briefing session|https://kannu.csc.fi/apps/files/?dir=/Course%20material/CSC%20Summer%20School%202019/slides&fileid=889173#]]
 * [[Lecture slides |https://kannu.csc.fi/s/3r8WK4cZfkKBgCS]] (27 MB pdf file)
 * [[MPI Reference |https://kannu.csc.fi/s/7WBScPiBbiLLX5a]] (1 MB pdf file)
 
