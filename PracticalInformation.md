@@ -2,7 +2,7 @@
 
 ## Getting to the venue and away from it
 
- * The venue is Solvallan urheiluopisto, address Nuuksiontie 82, Espoo. 
+ * The venue is [Halti Lake Lodge](https://haltialakelodge.com), address Solvallanrinne 2, Espoo. 
 
  * The airport to fly in is the Helsinki International (HEL). From there you can take the airport train (38 min) or the Finnair bus (35 min) to the Helsinki city center. 
 
