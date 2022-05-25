@@ -6,9 +6,9 @@
 
  * The airport to fly in is the Helsinki International (HEL). From there you can take the airport train (38 min) or the Finnair bus (35 min) to the Helsinki city center. 
 
- * On Tuesday, June 25, there will be a charter bus to the venue that leaves from a bus stop just outside the Modern Art Museum Kiasma, near the Helsinki central railway station, at 9:00. The bus should have a "CSC summer school" sign visible somewhere.
+ * On Sunday, June 26, there will be a charter bus to the venue that leaves from a bus stop just outside the Modern Art Museum Kiasma, near the Helsinki central railway station, at 9:00. The bus should have a "CSC summer school" sign visible somewhere.
 
- * A bus back to Helsinki city on the last day (July 4) leaves from Solvalla at 16:15 and it takes an hour at the most for it to reach Helsinki city. Plan your travel accordingly. 
+ * A bus back to Helsinki city on the last day (July 5) leaves from Solvalla at 13:15 and it takes an hour at the most for it to reach Helsinki city. Plan your travel accordingly. 
 
  * It is also possible to get to the venue on your own; public transportation works quite well. Plan your travel at http://reittiopas.fi.
 
@@ -34,7 +34,7 @@
 
  * The venue is by a lake, remember a swimming suit. 
 
- * Shampoo & shower gel, it won't be a hotel room.
+ * Shampoo & shower gel.
 
  * Check at http://www.worldstandards.eu/electricity/plug-voltage-by-country/ whether the Finnish electricity plug is similar to yours, and bring a converter if needed. 
 
@@ -48,10 +48,6 @@
 ## Lightning talks
 
 On the third day of the school the floor will be yours to present your research interests for other attendees. Prepare a lightning talk, 3 minutes / 1 slide sharp, about what are you working on. Please mind the very much varied background of the attendees, having HPC as the only common denominator. We will be listening to these on Thursday evening.
-
-## Summer school banquet
-
-In order to celebrate the 10th anniversary of CSC Summer School in High Performance computing, on Saturday we will have special banquet in Helsinki. There will be a charter bus transportation from Solvalla to Helsinki and back.
 
 ## Bring entertainment for the spare time
 
