@@ -1,12 +1,12 @@
-# CSC Summer School in High Performance Computing 2019
+# CSC Summer School in High Performance Computing 2022
 
 CSC Summer School brings together undergraduate and graduate students and postdoctoral researchers in different disciplines of scientific computing. The contents consist of lectures and hands-on training on parallel programming, code optimization and other necessary skills in high-performance computing. 
 
 ## Materials
-* [[Agenda|https://docs.google.com/spreadsheets/d/1TufhJbOldWKm4r-8GGO1MiF4qTWAi14A6fQBhn2RXbA/edit#gid=841525823]]
-* [[Slides from briefing session|https://kannu.csc.fi/s/8KAST4EGPbQyoBX]]
-* [[Lecture slides |https://kannu.csc.fi/s/3r8WK4cZfkKBgCS]] (27 MB pdf file)
-* [[MPI Reference |https://kannu.csc.fi/s/7WBScPiBbiLLX5a]] (1 MB pdf file)
+* [[Agenda|]]
+* [[Slides from briefing session|]]
+* [[Lecture slides |]] (27 MB pdf file)
+* [[MPI Reference |]] (1 MB pdf file)
 
 ## Advance information
 
