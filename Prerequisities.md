@@ -18,8 +18,8 @@
 ### Required for working locally 
 
 If you prefer coding on your laptop rather than on a supercomputer platform, ensure you have the following installed:
-   - gcc and gfortran (4.8 or later, 5.x or 6.x preferred)
-   - MPI library, e.g. MPICH or OpenMPI
+   - gcc and gfortran (4.8 or later, 9.x or 10.x preferred)
+   - MPI library, e.g. OpenMPI or MPICH
    - git
    - Text editor (emacs, vim, gedit)
    - libpng 
