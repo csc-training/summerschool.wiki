@@ -66,7 +66,9 @@ In addition to the instructed sports sessions in the agenda, you have plenty of 
 
 ## Miscellaneous
 
- * You will need cash (euros) mostly for public transportation (i.e. to reach downtown Helsinki in other times than the transportation referred to above), in all other places the most common credit cards should work ok. In general, the expenses are covered by the fee. 
+ * Most common credit cards should work ok in the Helsinki Metropolitan area. In general, the expenses are covered by the fee.
+ 
+ * Note that you can't buy tickets for public transportation (outside the venue) with cash or on the bus/train/tram. Tickets can be purchased in advance from the HSL app, HSL ticket dispensers (located all around Helsinki and near train stations) or at R-kiosks. More detail [here](https://www.myhelsinki.fi/info/getting-around-helsinki).
 
  * There will be no insurances for the participants (e.g. to cover expenses of injuries during sport, sauna evenings, or due to general exhaustion), ensure you have one if you feel needing it. 
 
