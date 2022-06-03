@@ -57,7 +57,6 @@ On the third day of the school the floor will be yours to present your research 
 
  * DVD's/Blu-rays of good series and movies.
  * Board, card, role-playing etc games - there will be a lot of good company around for playing them.
- * We can also arrange a PS4 or alike on site, upon request. Just let us know if you want to have one around.
    
 ## Sports
 
@@ -70,9 +69,9 @@ In addition to the instructed sports sessions in the agenda, you have plenty of 
 
 ## Miscellaneous
 
- * Most common credit cards should work ok in the Helsinki Metropolitan area. In general, the expenses are covered by the fee.
+ * Most common credit cards should work ok in the Helsinki Metropolitan area. 
  
- * Note that you can't buy tickets for public transportation (outside the venue) with cash or on the bus/train/tram. Tickets can be purchased in advance from the HSL app, HSL ticket dispensers (located all around Helsinki and near train stations) or at R-kiosks. More detail [here](https://www.myhelsinki.fi/info/getting-around-helsinki).
+ * Note that you can't buy tickets for public transportation with cash or on the bus/train/tram. Tickets can be purchased in advance from the HSL app, HSL ticket dispensers (located all around Helsinki and near train stations) or at R-kiosks. More details about [public transportation](https://www.myhelsinki.fi/info/getting-around-helsinki) in Helsinki area.
 
  * There will be no insurances for the participants (e.g. to cover expenses of injuries during sport, sauna evenings, or due to general exhaustion), ensure you have one if you feel needing it. 
 
