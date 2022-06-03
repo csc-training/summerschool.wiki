@@ -32,7 +32,7 @@ CSC Summer School brings together undergraduate and graduate students and postdo
 * ​[[Tutorial to shell scripting in Linux|http://www.freeos.com/guides/lsst/]]
 * ​[[Beginner tutorials to C programming|http://www.cprogramming.com/tutorial.html]]
 * ​[[Beginner tutorial to Fortran programming|http://www.fortrantutorial.com/index.php]]
-* [[MPI and OpenMP reference]|https://www.rookiehpc.com/]]
+* [[MPI and OpenMP reference|https://www.rookiehpc.com]]
 * A gentle introduction to parallel programming with MPI [[​Part 1|http://bit.ly/r7BTwP]], [[​Part 2|http://bit.ly/oDcDMg]], [[​Part 3|http://bit.ly/p560It]] (each link leads to a few-minute video clip)  
 * [MPI Forum](https://www.mpi-forum.org/): official reference documentation etc.
 * [OpenMP ARB](https://www.openmp.org/): official reference documentation etc.
