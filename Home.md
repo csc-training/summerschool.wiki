@@ -12,7 +12,6 @@ CSC Summer School brings together undergraduate and graduate students and postdo
 
 * [[Practical information|PracticalInformation]] 
 * [[Prerequisite information|Prerequisities]]
-* Slides from the briefing session on Tuesday
 
 ## Social
 
@@ -21,16 +20,15 @@ CSC Summer School brings together undergraduate and graduate students and postdo
 * [[Helsinki guide|HelsinkiGuide]] - Things to see & do in Helsinki. 
 
 <!---
-## Running parallel jobs on Sisu 
+## Running parallel jobs on  
 
-* Example job scripts for MPI job and hybrid OpenMP MPI job
-* Sisu user's guide: ​https://research.csc.fi/sisu-user-guide
-* [[SLURM ​homepage|https://computing.llnl.gov/linux/slurm/]]
+* Puhti and Mahti user guides: ​https://docs.csc.fi
+* [[SLURM ​homepage|https://slurm.schedmd.com/]]
 -->
 
 ## External resources 
 
-* [[Unix tutorial for beginners|http://www.ee.surrey.ac.uk/Teaching/Unix/]]
+* [[Linux tutorial for beginners|https://docs.csc.fi/support/tutorials/env-guide/overview/]]
 * ​[[Tutorial to shell scripting in Linux|http://www.freeos.com/guides/lsst/]]
 * ​[[Beginner tutorials to C programming|http://www.cprogramming.com/tutorial.html]]
 * ​[[Beginner tutorial to Fortran programming|http://www.fortrantutorial.com/index.php]]
@@ -38,3 +36,4 @@ CSC Summer School brings together undergraduate and graduate students and postdo
 * ​[[MPI tutorial|https://computing.llnl.gov/tutorials/mpi/]]
 * A gentle introduction to parallel programming with MPI [[​Part 1|http://bit.ly/r7BTwP]], [[​Part 2|http://bit.ly/oDcDMg]], [[​Part 3|http://bit.ly/p560It]] (each link leads to a few-minute video clip)  
 * [MPI Forum](https://www.mpi-forum.org/): official reference documentation etc.
+* [OpenMP ARB](https://www.openmp.org/): official reference documentation etc.
