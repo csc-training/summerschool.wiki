@@ -3,10 +3,10 @@
 CSC Summer School brings together undergraduate and graduate students and postdoctoral researchers in different disciplines of scientific computing. The contents consist of lectures and hands-on training on parallel programming, code optimization and other necessary skills in high-performance computing. 
 
 ## Materials
-* [[Draft Agenda|https://kannu.csc.fi/s/fSWGq5GZ6527Qy3]]
+* [[Agenda|https://kannu.csc.fi/s/fSWGq5GZ6527Qy3]]
 * [[Slides from briefing session|]]
-* [[Lecture slides |]] (27 MB pdf file)
-* [[MPI Reference |]] (1 MB pdf file)
+* [[Lecture slides |https://kannu.csc.fi/s/T79FfogWFs9Aix4]] (27 MB pdf file)
+* [[MPI Reference |https://kannu.csc.fi/s/EHNZRPWjjfb8c3g]] (1 MB pdf file)
 
 ## Advance information
 
