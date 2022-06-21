@@ -16,13 +16,13 @@
 
 ## Registration
 
- * You can register to hotel upon arrival. Hotel staff will then guide you to summerschool class room for registering to summer school itself.
-
  * The registration to summer school will open at 9:30.
 
  * At 11.00 am the registration will be closed and we will kick off the school with a briefing session. People arriving later will get their room keys, materials etc when they arrive. 
 
  * Helsinki region natives arriving to the venue on their own (i.e. those having flexibility on their arrival) are asked to show up at any other time than at the arrival of the bus from Helsinki city (at around 09:45). 
+
+ * Registration to the hotel should be done after the afternoon lectures (before dinner) at 16:00.
 
 ## What things to pack?
 
