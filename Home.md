@@ -1,9 +1,9 @@
-# CSC Summer School in High Performance Computing 2022
+# CSC Summer School in High Performance Computing 2023
 
 CSC Summer School brings together undergraduate and graduate students and postdoctoral researchers in different disciplines of scientific computing. The contents consist of lectures and hands-on training on parallel programming, code optimization and other necessary skills in high-performance computing. 
 
 ## Materials
-* [[Agenda|https://kannu.csc.fi/s/fSWGq5GZ6527Qy3]]
+* [[Agenda|https://docs.google.com/spreadsheets/d/1IhDLVAbZRmx7MR-Ko05bRAnArVmSbV6odEVNbnlR47w/edit#gid=0]]
 * [[Slides from briefing session|https://kannu.csc.fi/s/embq8Kn7X8EfbfG]]
 * [[Lecture slides |https://kannu.csc.fi/s/T79FfogWFs9Aix4]] (27 MB pdf file)
 * [[MPI Reference |https://kannu.csc.fi/s/EHNZRPWjjfb8c3g]] (1 MB pdf file)
@@ -15,6 +15,7 @@ CSC Summer School brings together undergraduate and graduate students and postdo
 
 ## Social
 
+* A [[Chat Channel | https://chat.csc.fi/group/Summer_School_in_HPC_2023]] for the present participants to get help with accounts and github.
 * A [[LinkedIn group|https://www.linkedin.com/groups/12051233]] for present participants and alumni.
 * Use the hashtag #CSCSummerSchool when tweeting about the school.
 * [[Helsinki guide|HelsinkiGuide]] - Things to see & do in Helsinki. 
@@ -22,6 +23,7 @@ CSC Summer School brings together undergraduate and graduate students and postdo
 <!---
 ## Running parallel jobs on  
 
+* [[LUMI user guide|​https://docs.lumi-supercomputer.eu/]]
 * [[Puhti and Mahti user guides|​https://docs.csc.fi]]
 * [[SLURM ​homepage|https://slurm.schedmd.com/]]
 -->
