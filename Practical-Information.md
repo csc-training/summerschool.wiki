@@ -2,17 +2,17 @@
 
 ## Getting to the venue and away from it
 
- * The venue is [Halti Lake Lodge](https://haltialakelodge.com), address Solvallanrinne 2, Espoo. 
+ * The venue is [Nuuksio Hotelli](https://haltialakelodge.com), address Naruportintie 68 Espoo. 
 
- * The airport to fly in is the Helsinki International (HEL). From there you can take the airport train (38 min) or the Finnair bus (35 min) to the Helsinki city center. 
+ * The airport to fly in is the Helsinki International (HEL). From there you can take the airport train (38 min) to the Helsinki city center. 
 
- * On Sunday, June 26, there will be a charter bus to the venue that leaves from a bus stop just outside the Modern Art Museum Kiasma, near the Helsinki central railway station, at 9:00. The bus should have a "CSC summer school" sign visible somewhere.
+ * On Sunday, June 27, there will be a charter bus to the venue that leaves from a bus stop just outside the Modern Art Museum Kiasma, near the Helsinki central railway station, at 9:00. The bus should have a "CSC summer school" sign visible somewhere.
 
- * A bus back to Helsinki city on the last day (July 5) leaves from Solvalla at 13:15 and it takes an hour at the most for it to reach Helsinki city. Plan your travel accordingly. 
+ * A bus back to Helsinki city on the last day (July 6) leaves from Solvalla at 13:15 and it takes an hour at the most for it to reach Helsinki city. Plan your travel accordingly. 
 
  * It is also possible to get to the venue on your own; public transportation works quite well. Plan your travel at http://reittiopas.fi.
 
- * There is a lot of free-of-charge parking space for those who arrive with their own car. Drive up the hill on your right hand side (follow the sign to "Solvalla Arena"), there's the nearest parking lot to our accommodation facilities. 
+ * There is parking space for those who arrive with their own car.  
 
 ## Registration
 
@@ -26,7 +26,7 @@
 
 ## What things to pack?
 
- * The day temperature will be around 20 degrees Celsius, give or take 5 degrees - dress accordingly. Bringing an umbrella and/or a rain coat will not be a totally bad idea. Neither will a sun screen. Check the weather forecast before departure e.g. at http://en.ilmatieteenlaitos.fi/weather/espoo/espoon%20keskus?forecast=long 
+ * The day temperature will be around 20 degrees Celsius, give or take 5 degrees - dress accordingly. Bringing an umbrella and/or a rain coat will not be a totally bad idea. Neither will a sunscreen. Check the weather forecast before departure e.g. at http://en.ilmatieteenlaitos.fi/weather/espoo/espoon%20keskus?forecast=long 
 
  * There will be no dress code whatsoever for the school or any of the social events; please have a relaxed outfit. 
 
@@ -37,8 +37,6 @@
  * Towels and linen will be provided by the venue. However, according to previous years' experience, an additional towel may come handy (just one won't get dry between the afternoon sports and evening saunas, for instance). 
 
  * The venue is by a lake, remember a swimming suit. 
-
- * Shampoo & shower gel.
 
  * Check at http://www.worldstandards.eu/electricity/plug-voltage-by-country/ whether the Finnish electricity plug is similar to yours, and bring a converter if needed. 
 
@@ -51,11 +49,9 @@
 
 ## Lightning talks
 
-On the third day of the school the floor will be yours to present your research interests for other attendees. Prepare a lightning talk, 3 minutes / 1 slide sharp, about what are you working on. Please mind the very much varied background of the attendees, having HPC as the only common denominator. We will be listening to these on Tuesday evening.
+On the third day of the school (June 29) the floor will be yours to present your research interests for other attendees. Prepare a lightning talk, 3 minutes / 1 slide sharp, about what are you working on. Please mind the very much varied background of the attendees, having HPC as the only common denominator. We will be listening to these on Tuesday evening.
 
 ## Bring entertainment for the spare time
-
- * DVD's/Blu-rays of good series and movies.
  * Board, card, role-playing etc games - there will be a lot of good company around for playing them.
    
 ## Sports
