@@ -6,9 +6,9 @@
 
  * The airport to fly in is the Helsinki International (HEL). From there you can take the airport train (38 min) to the Helsinki city center. 
 
- * On Sunday, June 27, there will be a charter bus to the venue that leaves from a bus stop just outside the Modern Art Museum Kiasma, near the Helsinki central railway station, at 9:00. The bus should have a "CSC summer school" sign visible somewhere.
+ * On Tuesday, June 27, there will be a charter bus to the venue that leaves from a bus stop just outside the Modern Art Museum Kiasma, near the Helsinki central railway station, at 9:00. The bus should have a "CSC summer school" sign visible somewhere.
 
- * A bus back to Helsinki city on the last day (July 6) leaves from Solvalla at 13:15 and it takes an hour at the most for it to reach Helsinki city. Plan your travel accordingly. 
+ * A bus back to Helsinki city on the last day (July 6) leaves from the venue at 13:15 and it takes an hour at the most for it to reach Helsinki city. Plan your travel accordingly. 
 
  * It is also possible to get to the venue on your own; public transportation works quite well. Plan your travel at http://reittiopas.fi.
 
