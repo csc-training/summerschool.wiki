@@ -16,7 +16,7 @@
 ### Required for working locally 
 
 If you prefer coding on your laptop rather than on a supercomputer platform, ensure you have the following installed:
-   - gcc and gfortran (4.8 or later, 9.x or 10.x preferred)
+   - gcc and gfortran ( 9.x or later preferred)
    - MPI library, e.g. OpenMPI or MPICH
    - git
    - Text editor (emacs, vim, gedit)
@@ -58,7 +58,11 @@ Below is a list of topics and Linux commands that you should be familiar with be
    - Basic usage of one of the following text editors: Emacs, vim, nano, gedit
 
  * What is a compiler and a linker
+ 
+ * Version control with Github
+    - Basic usage: cloning a repository, keeping track of the changes, and pushing the final version 
 
 If you feel uncomfortable with some of the above, here are links for fast self-study:
  * Learn UNIX in 10 minutes - http://freeengineer.org/learnUNIXin10minutes.html
  * Comprehensive tutorials on UNIX commands - http://www.ee.surrey.ac.uk/Teaching/Unix/
+ * Github documentation - https://coderefinery.github.io/git-intro/
