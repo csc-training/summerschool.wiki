@@ -4,9 +4,9 @@ CSC Summer School brings together undergraduate and graduate students and postdo
 
 ## Materials
 * [[Agenda|https://docs.google.com/spreadsheets/d/1IhDLVAbZRmx7MR-Ko05bRAnArVmSbV6odEVNbnlR47w/edit#gid=0]]
-* [[Slides from briefing session|https://kannu.csc.fi/s/embq8Kn7X8EfbfG]]
-* [[Lecture slides |https://kannu.csc.fi/s/T79FfogWFs9Aix4]] (27 MB pdf file)
-* [[MPI Reference |https://kannu.csc.fi/s/EHNZRPWjjfb8c3g]] (1 MB pdf file)
+* [[Slides from briefing session|]]
+* [[Lecture slides |]] (27 MB pdf file)
+* [[MPI Reference |]] (1 MB pdf file)
 
 ## Advance information
 
@@ -32,7 +32,7 @@ CSC Summer School brings together undergraduate and graduate students and postdo
 
 * [[Linux tutorial for beginners|https://docs.csc.fi/support/tutorials/env-guide/overview/]]
 * ​[[Tutorial to shell scripting in Linux|http://www.freeos.com/guides/lsst/]]
-* [[Github guide | https://coderefinery.github.io/git-intro/]]
+* [[Version control with git | https://coderefinery.github.io/git-intro/]]
 * ​[[Beginner tutorials to C programming|http://www.cprogramming.com/tutorial.html]]
 * ​[[Beginner tutorial to Fortran programming|http://www.fortrantutorial.com/index.php]]
 * [[MPI and OpenMP reference|https://www.rookiehpc.com]]
