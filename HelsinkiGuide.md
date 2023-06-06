@@ -2,9 +2,9 @@
 
 ## Getting there and back
 
-In the daytime the combination of the bus 245A to "Espoon keskus" and a regional train from there (and the reverse) works quite well. However, you should bear in mind that the 245A connection disappears early: the last one leaves such that you can make it with the U-train leaving at 21:37 from the Helsinki central railway station. Check the timetables at: [Reittiopas](https://reittiopas.hsl.fi/).
+In the daytime the combination of the bus 244 to "Espoon keskus" and a regional train from there (and the reverse) works quite well. However, you should bear in mind that the 244 connection disappears early: the last one leaves such that you can make it with the L-train leaving at 22:29 from the Helsinki central railway station.  Check the timetables at: [Reittiopas](https://reittiopas.hsl.fi/) (we recommend using the HSL mobile app).
 
-The only reasonable option later than that is to take a local train to Leppävaara or to Espoon keskus and a taxi to Solvalla from there. Sharing it e.g. with three other people will make the price reasonable (the full price is around 30-40 euros depending on whether you take it from Leppävaara or Espoon keskus; it will be around 70-80 euros from Helsinki city centre). Remember to catch the last regional train (L) to Espoon keskus at 03:47 (only on Sat and Sun mornings). Next one is at 5:59 so don't panic in case you don't make it. There are later some bus connections, check the ​[Reittiopas](https://reittiopas.hsl.fi/) noting whereabouts they will leave. 
+The only reasonable option later than that is to take a local train to Leppävaara or to Espoon keskus and a taxi to Hotelli Nuuksio from there. Sharing it e.g. with three other people might make the price reasonable (the full price is around 30-40 euros depending on whether you take it from Leppävaara or Espoon keskus; it will be around 70-80 euros from Helsinki city centre). Remember to catch the last regional train (L) to Espoon keskus at 03:59 (only on Sat and Sun mornings). Next one is at 5:59 so don't panic in case you don't make it. There are later some bus connections, check the ​[Reittiopas](https://reittiopas.hsl.fi/) noting whereabouts they will leave. 
 
 ## Places to see
 
@@ -41,9 +41,8 @@ Have some "pussikalja" (=buy a bagful of beer from a grocery store and drink the
 
 ### More unusual attractions
 
-* [Metro] The northernmost metro station in the world, Mellunmäki. A trip there will also show you the downside of the Nordic welfare society.
 * [Tram or Metro] Merihaka district is a brutalist architecture masterpiece from the 70's. The spirit of Finlandization is strong here. There's also a new [public sauna](https://kulttuurisauna.fi/) by the sea you can reserve.
-* [Tram or Metro] For an authentic and unique experience, visit [Kotiharju Sauna](http://www.kotiharjunsauna.fi/) (Harjutorinkatu 1) in Kallio. It's the last wood-heated public sauna in the city. There's also a frige to keep your "pussikalja" cool for relaxing out on the porch between sauna sessions. 
+* [Tram or Metro] For an authentic and unique experience, visit [Kotiharju Sauna](http://www.kotiharjunsauna.fi/) (Harjutorinkatu 1) in Kallio. It's the last wood-heated public sauna in the city. There's also a fridge to keep your "pussikalja" cool for relaxing out on the porch between sauna sessions. 
 
 ## Places to eat
 
