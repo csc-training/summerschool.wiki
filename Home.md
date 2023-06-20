@@ -35,7 +35,6 @@ CSC Summer School brings together undergraduate and graduate students and postdo
 * [[Version control with git | https://coderefinery.github.io/git-intro/]]
 * ​[[Beginner tutorials to C programming|http://www.cprogramming.com/tutorial.html]]
 * ​[[Beginner tutorial to Fortran programming|http://www.fortrantutorial.com/index.php]]
-* [[MPI and OpenMP reference|https://www.rookiehpc.com]]
 * A gentle introduction to parallel programming with MPI [[​Part 1|https://www.youtube.com/watch?v=BPSgXQ9aUXY]], [[​Part 2|https://www.youtube.com/watch?v=7CURxqD7RaM]], [[​Part 3|https://www.youtube.com/watch?v=vHZcR9kgMRk]] (each link leads to a few-minute video clip)  
 * [MPI Forum](https://www.mpi-forum.org/): official reference documentation etc.
 * [OpenMP ARB](https://www.openmp.org/): official reference documentation etc.
