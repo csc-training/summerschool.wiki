@@ -2,7 +2,7 @@
 
 ## Getting to the venue and away from it
 
- * The venue is [Nuuksio Hotelli](https://haltialakelodge.com), address Naruportintie 68 Espoo. 
+ * The venue is [Nuuksio Hotelli](https://haltialakelodge.com), address Naruportintie 68, Espoo. 
 
  * The airport to fly in is the Helsinki International (HEL). From there you can take the airport train (38 min) to the Helsinki city center. 
 
@@ -10,7 +10,7 @@
 
  * A bus back to Helsinki city on the last day (July 6) leaves from the venue at 13:15 and it takes an hour at the most for it to reach Helsinki city. Plan your travel accordingly. 
 
- * It is also possible to get to the venue on your own; public transportation works quite well. Plan your travel at http://reittiopas.fi.
+ * It is also possible to get to the venue on your own; public transportation works quite well. Plan your travel at https://reittiopas.fi.
 
  * There is parking space for those who arrive with their own car.  
 
@@ -26,7 +26,7 @@
 
 ## What things to pack?
 
- * The day temperature will be around 20 degrees Celsius, give or take 5 degrees - dress accordingly. Bringing an umbrella and/or a rain coat will not be a totally bad idea. Neither will a sunscreen. Check the weather forecast before departure e.g. at http://en.ilmatieteenlaitos.fi/weather/espoo/espoon%20keskus?forecast=long 
+ * The day temperature will be around 20 degrees Celsius, give or take 5 degrees - dress accordingly. Bringing an umbrella and/or a rain coat will not be a totally bad idea. Neither will a sunscreen. Check the weather forecast before departure e.g. at https://en.ilmatieteenlaitos.fi/local-weather/espoo/nuuksio?forecast=long 
 
  * There will be no dress code whatsoever for the school or any of the social events; please have a relaxed outfit. 
 
@@ -36,11 +36,11 @@
 
  * The venue is by a lake, remember a swimming suit. 
 
- * Check at http://www.worldstandards.eu/electricity/plug-voltage-by-country/ whether the Finnish electricity plug is similar to yours, and bring a converter if needed. 
+ * Check at https://www.worldstandards.eu/electricity/plug-voltage-by-country/ whether the Finnish electricity plug is similar to yours, and bring a converter if needed. 
 
  * There may be some mosquitoes around (not dangerous in any manner, only annoying). Taking some antihistamine daily will help in reducing the itching of the bites. Consider bringing some repellent if you are really annoyed by those buggers. 
 
- * Smokers: there is no place anywhere near the venue to buy cigarettes - bring a large enough stack of your own (and have some extra for increased personal consumption and for people who have "quit smoking" :-)) 
+ * Smokers: there is no place anywhere near the venue to buy cigarettes 
 
  * Food/drinks: there will be plenty of food served throughout the summer school. Note that there are only limited opportunities to purchase extra drinks etc. (e.g. for sport or evening activities), so if you think you need any extra supplies, consider bringing them with you. We will have a lounge with a small kitchen in our dedicated use. The kitchen features a fridge, water boiler and a coffee maker. 
   - Announced special diets have been communicated to the venue, but if you are unsure with anything, just contact us.
@@ -57,7 +57,7 @@ On the third day of the school (June 29) the floor will be yours to present your
 Doing sports is an important theme of the school. Please participate actively in the sports sessions in the agenda and try out sport activities you are not familiar with yet! 
 
 In addition to the instructed sports sessions in the agenda, you have plenty of other possibilities.
- * There are very nice jogging and mountain biking routes starting from the front door of our Rinne building. Hilly and thus quite demanding, but nice. (Mountain bikes not provided; just if you happen to own one and you live in the Helsinki region you may want to consider bringing it with you.)
+ * There are very nice jogging and mountain biking routes. (Mountain bikes not provided; just if you happen to own one and you live in the Helsinki region you may want to consider bringing it with you.)
 
 ## Miscellaneous
 
