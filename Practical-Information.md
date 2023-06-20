@@ -2,7 +2,7 @@
 
 ## Getting to the venue and away from it
 
- * The venue is [Nuuksio Hotelli](https://haltialakelodge.com), address Naruportintie 68, Espoo. 
+ * The venue is [Hotelli Nuuksio](https://hotellinuuksio.fi/en), address Naruportintie 68, Espoo. 
 
  * The airport to fly in is the Helsinki International (HEL). From there you can take the airport train (38 min) to the Helsinki city center. 
 
