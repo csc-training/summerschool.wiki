@@ -1,4 +1,4 @@
-# CSC Summer School in High Performance Computing 2023
+# CSC Summer School in High Performance Computing 2024
 
 CSC Summer School brings together undergraduate and graduate students and postdoctoral researchers in different disciplines of scientific computing. The contents consist of lectures and hands-on training on parallel programming, code optimization and other necessary skills in high-performance computing. 
 
