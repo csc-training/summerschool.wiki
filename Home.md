@@ -33,6 +33,7 @@ CSC Summer School brings together undergraduate and graduate students and postdo
 * [[Linux tutorial for beginners|https://docs.csc.fi/support/tutorials/env-guide/overview/]]
 * ​[[Tutorial to shell scripting in Linux|http://www.freeos.com/guides/lsst/]]
 * [[Version control with git | https://coderefinery.github.io/git-intro/]]
+* [[CSC Computing Environment | https://csc-training.github.io/csc-env-eff/]]
 * ​[[Beginner tutorials to C programming|http://www.cprogramming.com/tutorial.html]]
 * ​[[Beginner tutorial to Fortran programming|http://www.fortrantutorial.com/index.php]]
 * [[MPI and OpenMP reference|https://rookiehpc.org/]]
