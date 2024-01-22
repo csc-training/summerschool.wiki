@@ -47,7 +47,7 @@
 
 ## Lightning talks
 
-On the third day of the school (June 29) the floor will be yours to present your research interests for other attendees. Prepare a lightning talk, 3 minutes / 1 slide sharp, about what are you working on. Please mind the very much varied background of the attendees, having HPC as the only common denominator. We will be listening to these on Thursday evening.
+On the third day of the school (June 27) the floor will be yours to present your research interests for other attendees. Prepare a lightning talk, 3 minutes / 1 slide sharp, about what are you working on. Please mind the very much varied background of the attendees, having HPC as the only common denominator. We will be listening to these on Thursday evening.
 
 ## Bring entertainment for the spare time
  * Board, card, role-playing etc games - there will be a lot of good company around for playing them.
@@ -58,6 +58,7 @@ Doing sports is an important theme of the school. Please participate actively in
 
 In addition to the instructed sports sessions in the agenda, you have plenty of other possibilities.
  * There are very nice jogging and mountain biking routes. (Mountain bikes not provided; just if you happen to own one and you live in the Helsinki region you may want to consider bringing it with you.)
+ * The hotel has fields and provides accessories for various activities, football, basketball, frisbee golf, rowing, swimming and also some board games.
 
 ## Miscellaneous
 
