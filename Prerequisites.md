@@ -13,14 +13,6 @@
    - Pdf reader 
 
 
-### Required for working locally 
-
-If you prefer coding on your laptop rather than on a supercomputer platform, ensure you have the following installed:
-   - gcc and gfortran ( 9.x or later preferred)
-   - MPI library, e.g. OpenMPI or MPICH
-   - git
-   - Text editor (emacs, vim, gedit)
-   - libpng 
 
 ### Convenient to have 
 
