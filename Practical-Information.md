@@ -6,7 +6,7 @@
 
  * The airport to fly in is the Helsinki International (HEL). From there you can take the airport train (38 min) to the Helsinki city center. 
 
- * On Tuesday, June 27, there will be a charter bus to the venue that leaves from a bus stop just outside the Modern Art Museum Kiasma, near the Helsinki central railway station, at 9:00. The bus should have a "CSC summer school" sign visible somewhere.
+ * On Tuesday, June 25, there will be a charter bus to the venue that leaves from a bus stop just outside the Modern Art Museum Kiasma, near the Helsinki central railway station, at 9:00. The bus should have a "CSC summer school" sign visible somewhere.
 
  * A bus back to Helsinki city on the last day (July 4) leaves from the venue at 13:15 and it takes an hour at the most for it to reach Helsinki city. Plan your travel accordingly. 
 
@@ -47,7 +47,7 @@
 
 ## Lightning talks
 
-On the third day of the school (June 27) the floor will be yours to present your research interests for other attendees. Prepare a lightning talk, 3 minutes / 1 slide sharp, about what are you working on. Please mind the very much varied background of the attendees, having HPC as the only common denominator. We will be listening to these on Thursday evening.
+On the first day of the school (June 25) the floor will be yours to present your research interests for other attendees. Prepare a lightning talk, 3 minutes / 1 slide sharp, about what are you working on. Please mind the very much varied background of the attendees, having HPC as the only common denominator. We will be listening to these on Thursday evening.
 
 ## Bring entertainment for the spare time
  * Board, card, role-playing etc games - there will be a lot of good company around for playing them.
@@ -64,7 +64,7 @@ In addition to the instructed sports sessions in the agenda, you have plenty of 
 
  * Most common credit cards should work ok in the Helsinki Metropolitan area. 
  
- * Note that you can't buy tickets for public transportation with cash or on the bus/train/tram. Tickets can be purchased in advance from the HSL app, HSL ticket dispensers (located all around Helsinki and near train stations) or at R-kiosks. More details about [public transportation](https://www.myhelsinki.fi/info/getting-around-helsinki) in Helsinki area.
+ * Note that you can't buy tickets for public transportation with cash or on the bus/train/tram! Tickets can be purchased in advance from the HSL app, HSL ticket dispensers (located all around Helsinki and near train stations) or at R-kiosks. More details about [public transportation](https://www.myhelsinki.fi/info/getting-around-helsinki) in Helsinki area.
 
  * There will be no insurances for the participants (e.g. to cover expenses of injuries during sport, sauna evenings, or due to general exhaustion), ensure you have one if you feel needing it. 
 
