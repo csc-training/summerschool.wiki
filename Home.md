@@ -15,7 +15,7 @@ CSC Summer School brings together undergraduate and graduate students and postdo
 
 ## Social
 
-* A [[Chat Channel | https://chat.csc.fi/group/Summer_School_in_HPC_2023]] for the present participants to get help with accounts and github.
+* A [[Chat Channel | https://chat.csc.fi/group/Summer_School_in_HPC_2024]] for the present participants to get help with accounts and github.
 * A [[LinkedIn group|https://www.linkedin.com/groups/12051233]] for present participants and alumni.
 * Use the hashtag #CSCSummerSchool when tweeting about the school.
 * [[Helsinki guide|HelsinkiGuide]] - Things to see & do in Helsinki. 
