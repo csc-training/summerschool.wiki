@@ -6,7 +6,8 @@
 
  * The airport to fly in is the Helsinki International (HEL). From there you can take the airport train (38 min) to the Helsinki city center. 
 
- * On Tuesday, June 25, there will be a charter bus to the venue that leaves from Mikonkatu 19 (in  Rautatientori ), near the Helsinki central railway station, at 9:00. The bus should have a "CSC summer school" sign visible somewhere.
+ * On Tuesday, June 25, there will be a charter bus to the venue that leaves from [Mikonkatu 19](https://maps.app.goo.gl/WFBapUADTkxchhJG6) 
+ (in  Rautatientori ), near the Helsinki central railway station, at 9:00. The bus should have a "CSC summer school" sign visible somewhere.
 
  * A bus back to Helsinki city on the last day (July 4) leaves from the venue at 13:15 and it takes an hour at the most for it to reach Helsinki city. Plan your travel accordingly. 
 
