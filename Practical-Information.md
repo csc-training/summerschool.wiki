@@ -48,7 +48,7 @@
 
 ## Lightning talks
 
-On the first day of the school (June 25) the floor will be yours to present your research interests for other attendees. Prepare a lightning talk, 3 minutes / 1 slide sharp, about what are you working on. Please mind the very much varied background of the attendees, having HPC as the only common denominator. We will be listening to these on Thursday evening.
+On the first day of the school (June 25) the floor will be yours to present your research interests for other attendees. Prepare a lightning talk, 1 minute / 1 slide sharp, about  yourself and/or what are you working on. Please mind the very much varied background of the attendees, having HPC as the only common denominator. We will be listening to these on Tuesday evening.
 
 ## Bring entertainment for the spare time
  * Board, card, role-playing etc games - there will be a lot of good company around for playing them.
