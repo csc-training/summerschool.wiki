@@ -4,7 +4,7 @@ CSC Summer School brings together undergraduate and graduate students and postdo
 
 ## Materials
 * [[Agenda|https://docs.google.com/spreadsheets/d/1_diDXx7zXf4KA_ddEgufBdipwyheisxZemP9GV6AM48/edit?usp=sharing]]
-* [[Slides from briefing session|https://github.com/user-attachments/files/15967675/Opening.pdf]
+* [[Slides from briefing session|https://github.com/user-attachments/files/15967675/Opening.pdf]]
 * [[Lecture slides |https://csc-training.github.io/summerschool/]]
 
 ## Advance information
