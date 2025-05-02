@@ -1,11 +1,10 @@
-# CSC Summer School in High Performance Computing 2024
+# CSC Summer School in High Performance Computing 2025
 
 CSC Summer School brings together undergraduate and graduate students and postdoctoral researchers in different disciplines of scientific computing. The contents consist of lectures and hands-on training on parallel programming, code optimization and other necessary skills in high-performance computing. 
 
 ## Materials
-* [[Agenda|https://docs.google.com/spreadsheets/d/1_diDXx7zXf4KA_ddEgufBdipwyheisxZemP9GV6AM48/edit?usp=sharing]]
+
 * [[Slides from briefing session|https://github.com/user-attachments/files/15967675/Opening.pdf]]
-* [[Lecture slides |https://csc-training.github.io/summerschool/]]
 
 ## Advance information
 
@@ -14,7 +13,7 @@ CSC Summer School brings together undergraduate and graduate students and postdo
 
 ## Social
 
-* A [[Chat Channel | https://chat.csc.fi/group/Summer_School_in_HPC_2024]] for the present participants to get help with accounts and github.
+* A [[Chat Channel | https://chat.csc.fi/group/Summer_School_in_HPC_2025]] for the present participants to get help with accounts and github.
 * A [[LinkedIn group|https://www.linkedin.com/groups/12051233]] for present participants and alumni.
 * Use the hashtag #CSCSummerSchool when tweeting about the school.
 * [[Helsinki guide|HelsinkiGuide]] - Things to see & do in Helsinki. 
