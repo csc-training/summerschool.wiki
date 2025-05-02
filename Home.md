@@ -9,22 +9,12 @@ CSC Summer School brings together undergraduate and graduate students and postdo
 ## Advance information
 
 * [[Practical information|Practical Information]] 
-* [[Prerequisite information|Prerequisites]]
 
-## Social
+## Social media
 
 * A [[Chat Channel | https://chat.csc.fi/group/Summer_School_in_HPC_2025]] for the present participants to get help with accounts and github.
 * A [[LinkedIn group|https://www.linkedin.com/groups/12051233]] for present participants and alumni.
 * Use the hashtag #CSCSummerSchool when tweeting about the school.
-* [[Helsinki guide|HelsinkiGuide]] - Things to see & do in Helsinki. 
-
-<!---
-## Running parallel jobs on  
-
-* [[LUMI user guide|​https://docs.lumi-supercomputer.eu/]]
-* [[Puhti and Mahti user guides|​https://docs.csc.fi]]
-* [[SLURM ​homepage|https://slurm.schedmd.com/]]
--->
 
 ## External resources 
 
