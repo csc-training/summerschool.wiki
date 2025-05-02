@@ -18,6 +18,7 @@
 
 ## What things to pack?
 
+* Laptop with a wireless connection, a web browser, and a ssh terminal
 * The day temperature will be likely around 20 °C but could be anywhere between 10 to 30 °C. Bringing an umbrella and/or a rain coat will not be a totally bad idea. Neither will a sunscreen. Check the weather forecast before departure e.g. at https://en.ilmatieteenlaitos.fi/local-weather/espoo/nuuksio?forecast=long.
 * There will be no dress code whatsoever for the school or any of the social events; please have a relaxed outfit. 
 * See the notes about sports below for the nature of the sports sessions and bring suitable outfit.
