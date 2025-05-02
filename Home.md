@@ -1,6 +1,6 @@
-# CSC Summer School in High Performance Computing 2025
+# CSC Summer School in High-Performance Computing 2025
 
-CSC Summer School brings together undergraduate and graduate students and postdoctoral researchers in different disciplines of scientific computing. The contents consist of lectures and hands-on training on parallel programming, code optimization and other necessary skills in high-performance computing. 
+*[Training page at the CSC training calendar.](https://csc.fi/en/training-calendar/csc-summer-school-in-high-performance-computing-2025/)*
 
 ## Materials
 
