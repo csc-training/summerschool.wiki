@@ -1,6 +1,6 @@
 # CSC Summer School in High-Performance Computing 2025
 
-*[Training page at the CSC training calendar.](https://csc.fi/en/training-calendar/csc-summer-school-in-high-performance-computing-2025/)*
+*[School in the CSC training calendar](https://csc.fi/en/training-calendar/csc-summer-school-in-high-performance-computing-2025/)*.
 
 ## Materials
 
