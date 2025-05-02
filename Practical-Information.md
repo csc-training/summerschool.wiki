@@ -1,4 +1,4 @@
-# Practical information about the Summer School
+# Practical Information
 
 ## Venue
 
