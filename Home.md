@@ -13,7 +13,7 @@ See also *[the CSC training calendar page](https://csc.fi/en/training-calendar/c
 * The venue is [Hotelli Nuuksio](https://hotellinuuksio.fi/en), Naruportintie 68, 02860 Espoo, Finland.
 * The closest airport is Helsinki Airport (HEL). From the airport you can take a train to the Helsinki city center, see https://www.hsl.fi/en/travelling/visitors/airport-train.
 * Bus transportation from Helsinki to Nuuksio is provided
-  * From Helsinki to Nuuksio: Tuesday, June 23, at 9:15, from [Mannerheiminaukio 2](https://maps.app.goo.gl/dnLJDbFkjK6bGjEdA) (in front of [the statue of Mannerheim](https://en.wikipedia.org/wiki/Equestrian_statue_of_Marshal_Mannerheim) and the entrance of [Kiasma museum](https://kiasma.fi/en/)). The bus should have a "CSC Summer School" sign visible.
+  * From Helsinki to Nuuksio: Tuesday, June 23, latest at 9:15 (please be on time), from [Mannerheiminaukio 2](https://maps.app.goo.gl/dnLJDbFkjK6bGjEdA) (in front of [the statue of Mannerheim](https://en.wikipedia.org/wiki/Equestrian_statue_of_Marshal_Mannerheim) and the entrance of [Kiasma museum](https://kiasma.fi/en/)). The bus should have a "CSC Summer School" sign visible.
   * From Nuuksio to Helsinki: Thursday, July 2, at 13:15, from Hotelli Nuuksio. Arrival in Helsinki by 14:30.
 * If you prefer, you may also arrive on your own too
   * Arrive by 10:00 on Tuesday, June 23.
