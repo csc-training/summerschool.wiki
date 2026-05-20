@@ -50,4 +50,5 @@
          .********----------*******-------******----------****************. 
       ....
       ```
-4. Wait for the summer school to start. We'll explain how to use LUMI and Mahti during the school.
+4. Wait for the summer school to start. Please do not use the summer school compute projects before the summer school.
+   We'll explain how to use LUMI and Mahti during the school.
