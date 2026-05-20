@@ -70,8 +70,9 @@ For the lightning talks, you should prepare **a one-page PDF slide**. The design
 Please **send the PDF** to Tuomas Rossi (CSC) via email by the day before the school starts. **Include in your message whether it's okay to share your slide with the school participants.** A quick note like "okay to share the PDF with the school participants" or "do not share the PDF with the school participants" is enough.
 
 
-## Miscellaneous practical notes
+## Further practical notes
 
+* Insurance is not provided by the organizers. If you feel you may need coverage (e.g. for activities, sauna evenings, or general health), please arrange your own insurance.
 * Last, but not least: Clean your desk before departing to the school! The school will be very intensive so you really want to minimize the time spent on duties you drag with you from your office. Either your learning experience or the work you think you would be doing during the school will suffer (probably both).
 
 
