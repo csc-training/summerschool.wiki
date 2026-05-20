@@ -63,7 +63,7 @@ In addition to the instructed activities in the schedule, you have plenty of oth
 On the first day of the school the floor will be yours for lightning talks. Lightning talks are:
 - Informal (we'll have some snacks and drinks at the same time)
 - Introductory (to put a face to the name; you can share your hobbies, research interest, or anything else you want people to know about you)
-- Short (< 1 minute per person)
+- Short (you'll have max 1 minute to present it)
 
 For the lightning talks, you should prepare **a one-page PDF slide**. The design is entirely up to you. Feel free to include images, text, drawings, or your favorite xkcd strip! The only mandatory item in the slide is **your name**.
 
