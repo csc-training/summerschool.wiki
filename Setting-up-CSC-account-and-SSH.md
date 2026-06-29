@@ -59,7 +59,7 @@
    - If your assurance level is low, raise it by following the instructions here: https://docs.csc.fi/accounts/strong-identification/
    - Note: Roihu can be accessed only if your identity assurance level is medium or high
 2. Read and accept the terms of service for Roihu in the project 2019219 at MyCSC as described here: https://docs.csc.fi/accounts/how-to-add-service-access-for-project/
-3. Obtain SSH certificate as described here: https://docs.csc.fi/computing/connecting/ssh-keys/#signing-public-key
+3. Obtain the SSH certificate as described here: https://docs.csc.fi/computing/connecting/ssh-keys/#signing-public-key
 4. Test the SSH connection as described here: https://docs.csc.fi/support/tutorials/roihu/#ssh-client
    - `ssh <username>@roihu-cpu.csc.fi` or `ssh <username>@roihu-gpu.csc.fi`. If you get the following output, then you are all set!
 
